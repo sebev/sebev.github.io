@@ -310,7 +310,7 @@ function HomePage() {
                 <Stack direction={"column"} spacing={2}>
                     <Typography id="courses" className="accent-title" variant="h5">Teaching</Typography>
 
-                    {courses.map((course) => (
+                    {[...courses].sort((a, b) => new Date(b.start).getTime() - new Date(a.start).getTime()).map((course) => (
                         <Card variant="outlined">
                             <CardContent>
                                 <Stack direction="row" justifyContent="space-between" spacing={2}>
